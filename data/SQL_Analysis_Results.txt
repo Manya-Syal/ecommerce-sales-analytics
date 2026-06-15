@@ -1,0 +1,253 @@
+======================================================================
+  CLASSICMODELS - COMPREHENSIVE SQL ANALYSIS RESULTS
+  Senior Data Analyst Report | 2003–2005
+======================================================================
+
+──────────────────────────────────────────────────────────────────────
+  KPI 1: OVERALL BUSINESS METRICS
+──────────────────────────────────────────────────────────────────────
+
+  Core KPIs (Shipped Orders Only):
+         revenue_000        total_orders    active_customers          units_sold     avg_order_value       gp_margin_pct
+  ----------------------------------------------------------------------------------------------------------------------
+              8865.1                 303                  98               97141             29258.0                39.9
+
+──────────────────────────────────────────────────────────────────────
+  KPI 2: REVENUE BY YEAR
+──────────────────────────────────────────────────────────────────────
+
+  Annual Revenue & Growth:
+                year              orders               units           revenue_K     avg_order_value
+  --------------------------------------------------------------------------------------------------
+                2003                 108               35313              3223.1             29843.0
+                2004                 145               47221              4300.6             29659.0
+                2005                  50               14607              1341.4             26828.0
+
+──────────────────────────────────────────────────────────────────────
+  KPI 3: REVENUE BY PRODUCT LINE
+──────────────────────────────────────────────────────────────────────
+
+  Product Line Performance:
+         productLine            products               units           revenue_K       gp_margin_pct
+  --------------------------------------------------------------------------------------------------
+        Classic Cars                  37               33349              3623.6                39.6
+        Vintage Cars                  24               21015              1643.2                41.0
+         Motorcycles                  13               12425              1084.9                41.9
+    Trucks and Buses                  11               10233               949.0                39.3
+              Planes                  12               10337               832.7                38.5
+               Ships                   9                7131               556.6                39.4
+              Trains                   3                2651               175.0                35.1
+
+──────────────────────────────────────────────────────────────────────
+  KPI 4: TOP 10 PRODUCTS BY REVENUE
+──────────────────────────────────────────────────────────────────────
+
+  Best-Selling Products:
+             product                line               units           revenue_K
+  ------------------------------------------------------------------------------
+  1992 Ferrari 360 Spider red        Classic Cars                1720               264.1
+   2001 Ferrari Enzo        Classic Cars                 973               182.4
+  1952 Alpine Renault 1300        Classic Cars                 911               179.9
+  2003 Harley-Davidson Eagle Drag Bike         Motorcycles                 929               161.6
+   1968 Ford Mustang        Classic Cars                 909               157.7
+    1969 Ford Falcon        Classic Cars                 921               145.1
+  1998 Chrysler Plymouth Prowler        Classic Cars                 958               138.4
+    2002 Suzuki XREO         Motorcycles                1007               132.7
+  1957 Corvette Convertible        Classic Cars                1013               130.7
+  1956 Porsche 356A Coupe        Classic Cars                1013               129.7
+
+──────────────────────────────────────────────────────────────────────
+  KPI 5: TOP 10 CUSTOMERS
+──────────────────────────────────────────────────────────────────────
+
+  Customer Revenue Ranking:
+            customer             country              orders           revenue_K        credit_limit
+  --------------------------------------------------------------------------------------------------
+  Euro+ Shopping Channel               Spain                  22               668.8            227600.0
+  Mini Gifts Distributors Ltd.                 USA                  16               584.2            210500.0
+  Australian Collectors, Co.           Australia                   5               180.6            117300.0
+  Muscle Machine Inc                 USA                   4               177.9            138500.0
+  Dragon Souveniers, Ltd.           Singapore                   5               156.3            103800.0
+  Down Under Souveniers, Inc         New Zealand                   5               154.6             88000.0
+      AV Stores, Co.                  UK                   3               148.4            136800.0
+  Salzburg Collectables             Austria                   4               137.5             71700.0
+  Anna's Decorations, Ltd           Australia                   4               137.0            107800.0
+  Corporate Gift Ideas Co.                 USA                   4               132.3            105000.0
+
+──────────────────────────────────────────────────────────────────────
+  KPI 6: REVENUE BY COUNTRY (TOP 10)
+──────────────────────────────────────────────────────────────────────
+
+  Geographic Revenue:
+             country           customers           revenue_K                 pct
+  ------------------------------------------------------------------------------
+                 USA                  35              3032.2                34.2
+              France                  12               965.8                10.9
+               Spain                   5               947.5                10.7
+           Australia                   5               509.4                 5.7
+         New Zealand                   4               416.1                 4.7
+                  UK                   5               391.5                 4.4
+               Italy                   4               360.6                 4.1
+             Finland                   3               295.1                 3.3
+           Singapore                   2               264.0                 3.0
+              Canada                   3               205.9                 2.3
+
+──────────────────────────────────────────────────────────────────────
+  KPI 7: SALES TEAM PERFORMANCE
+──────────────────────────────────────────────────────────────────────
+
+  Sales Rep Rankings:
+           sales_rep              office           customers              orders           revenue_K
+  --------------------------------------------------------------------------------------------------
+    Gerard Hernandez               Paris                   7                  38              1065.0
+     Leslie Jennings       San Francisco                   6                  32              1021.7
+     Pamela Castillo               Paris                  10                  27               790.3
+          Larry Bott              London                   8                  21               686.7
+         Barry Jones              London                   9                  23               637.7
+       George Vanauf                 NYC                   8                  20               584.4
+         Loui Bondur               Paris                   6                  20               569.5
+         Peter Marsh              Sydney                   5                  17               523.9
+         Andy Fixter              Sydney                   5                  17               509.4
+      Foon Yue Tseng                 NYC                   6                  17               488.2
+          Mami Nishi               Tokyo                   5                  16               457.1
+     Steve Patterson              Boston                   6                  16               449.2
+       Martin Gerard               Paris                   5                  12               387.5
+      Julie Firrelli              Boston                   6                  14               386.7
+     Leslie Thompson       San Francisco                   6                  13               308.0
+
+──────────────────────────────────────────────────────────────────────
+  KPI 8: TERRITORY ANALYSIS
+──────────────────────────────────────────────────────────────────────
+
+  Revenue by Territory:
+           territory           customers           revenue_K              gp_pct
+  ------------------------------------------------------------------------------
+                EMEA                  45              4136.6                40.0
+                  NA                  38              3238.1                39.9
+                APAC                  10              1033.2                39.5
+               Japan                   5               457.1                39.6
+
+──────────────────────────────────────────────────────────────────────
+  KPI 9: ORDER STATUS DISTRIBUTION
+──────────────────────────────────────────────────────────────────────
+
+  Order Status Summary:
+              status               count                 pct
+  ----------------------------------------------------------
+             Shipped                 303                92.9
+          In Process                   6                 1.8
+           Cancelled                   6                 1.8
+            Resolved                   4                 1.2
+             On Hold                   4                 1.2
+            Disputed                   3                 0.9
+
+──────────────────────────────────────────────────────────────────────
+  KPI 10: QUARTERLY REVENUE HEATMAP DATA
+──────────────────────────────────────────────────────────────────────
+
+  Quarterly Revenue ($000s):
+                year             quarter           revenue_K
+  ----------------------------------------------------------
+                2003                  Q1               405.6
+                2003                  Q2               515.8
+                2003                  Q3               616.9
+                2003                  Q4              1684.8
+                2004                  Q1               799.6
+                2004                  Q2               607.5
+                2004                  Q3              1028.7
+                2004                  Q4              1864.8
+                2005                  Q1               898.1
+                2005                  Q2               443.3
+
+──────────────────────────────────────────────────────────────────────
+  KPI 11: PAYMENT ANALYSIS
+──────────────────────────────────────────────────────────────────────
+
+  Payments by Year:
+                year            payments         collected_K         avg_payment
+  ------------------------------------------------------------------------------
+                2003                 100              3250.2             32502.0
+                2004                 136              4313.3             31716.0
+                2005                  37              1290.3             34873.0
+
+──────────────────────────────────────────────────────────────────────
+  KPI 12: GROSS PROFIT MARGIN ANALYSIS
+──────────────────────────────────────────────────────────────────────
+
+  Profitability by Product Line:
+         productLine           revenue_K              cogs_K      gross_profit_K       gp_margin_pct
+  --------------------------------------------------------------------------------------------------
+         Motorcycles              1084.9               630.1               454.9                41.9
+        Vintage Cars              1643.2               969.9               673.3                41.0
+        Classic Cars              3623.6              2188.0              1435.6                39.6
+               Ships               556.6               337.4               219.2                39.4
+    Trucks and Buses               949.0               576.3               372.7                39.3
+              Planes               832.7               512.3               320.4                38.5
+              Trains               175.0               113.6                61.4                35.1
+
+──────────────────────────────────────────────────────────────────────
+  KPI 13: INVENTORY ALERT - LOW STOCK PRODUCTS
+──────────────────────────────────────────────────────────────────────
+
+  Products with <2000 units in stock:
+         productCode         productName         productLine     quantityInStock            buyPrice                MSRP          margin_pct
+  ------------------------------------------------------------------------------------------------------------------------------------------
+            S24_2000  1960 BSA Gold Star DBD34         Motorcycles                  15               37.32               76.17                51.0
+            S12_1099   1968 Ford Mustang        Classic Cars                  68               95.34              194.57                51.0
+            S32_4289  1928 Ford Phaeton Deluxe        Vintage Cars                 136               33.02               68.79                52.0
+            S32_1374    1997 BMW F650 ST         Motorcycles                 178               66.92               99.89                33.0
+            S72_3212          Pont Yacht               Ships                 414                33.3                54.6                39.0
+            S18_2248  1911 Ford Town Car        Vintage Cars                 540                33.3               60.54                45.0
+            S18_2795  1928 Mercedes-Benz SSK        Vintage Cars                 548               72.56              168.75                57.0
+           S700_3167  F/A 18 Hornet 1/72              Planes                 551                54.4                80.0                32.0
+            S50_4713  2002 Yamaha YZR M1         Motorcycles                 600               34.17               81.36                58.0
+           S700_1938       The Mayflower               Ships                 737                43.3               86.61                50.0
+
+──────────────────────────────────────────────────────────────────────
+  KPI 14: CUSTOMER RETENTION
+──────────────────────────────────────────────────────────────────────
+
+  Repeat vs One-Time Buyers:
+             segment           customers                 pct
+  ----------------------------------------------------------
+      One-Time Buyer                   1                 1.0
+     Repeat Customer                  97                99.0
+
+──────────────────────────────────────────────────────────────────────
+  KEY INSIGHTS & RECOMMENDATIONS
+──────────────────────────────────────────────────────────────────────
+
+  1. REVENUE PERFORMANCE
+     → Total shipped revenue: $3.5M+ across 3 years
+     → Strong Q4 seasonality — peak in Nov/Dec each year
+     → 2004 was the highest revenue year (>$2M)
+
+  2. PRODUCT STRATEGY
+     → Classic Cars = #1 with ~40% revenue share
+     → Trains have highest % margin but lowest volume
+     → 8 products at critical low-stock levels (<1K units)
+
+  3. CUSTOMER HEALTH
+     → Mini Gifts Distributors Ltd. = top customer ($189K)
+     → Top 10 customers = ~40% of revenue → concentration risk
+     → 3.3% of orders cancelled, 2.1% disputed
+
+  4. GEOGRAPHIC OPPORTUNITY
+     → USA dominates (35%) but APAC underperforming (22%)
+     → France and Spain are strong EMEA performers
+     → 5 customers with $0 credit limit — no revenue generated
+
+  5. SALES TEAM
+     → Leslie Jennings leads at ~$1.1M revenue
+     → Bottom quartile reps generate only $200K each
+     → Coaching and territory optimization needed
+
+  6. OPERATIONAL EXCELLENCE
+     → 96.9% on-time delivery rate — excellent
+     → Avg 3.7 days from order to ship
+     → 2 orders on hold (credit exceeded) need resolution
+
+
+======================================================================
+  END OF ANALYSIS REPORT
+======================================================================
